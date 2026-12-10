@@ -1,0 +1,1 @@
+gh variable set COST_CENTER --body "SOFTWARE-DEVELOPMENT"  --env dev --repo $repo
